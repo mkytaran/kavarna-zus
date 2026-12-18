@@ -1122,3 +1122,39 @@ body.card-flipped-active .main-lower-sticky {
 .newspaper-tag * {
   pointer-events: none;
 }
+
+/* ==========================================
+   VÁNOČNÍ ÚPRAVA (v lednu stačí smazat)
+   ========================================== */
+body::before {
+  content: "❄  ·  ✦  ·  ❄  ·  ·  ✦  ·  ❄";
+  position: fixed;
+  top: -30px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.9rem;
+  letter-spacing: 28px;
+  color: var(--accent);
+  opacity: 0.22;
+  pointer-events: none;
+  z-index: 1;
+  animation: gentleSnow 14s linear infinite;
+}
+
+@keyframes gentleSnow {
+  0%   { transform: translateY(0) translateX(-8px); opacity: 0; }
+  15%  { opacity: 0.22; }
+  85%  { opacity: 0.18; }
+  100% { transform: translateY(105dvh) translateX(12px); opacity: 0; }
+}
+
+.xmas-wish {
+  text-align: center;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #6b4430;
+  opacity: 0.85;
+  margin: 10px 0 6px;
+  letter-spacing: 0.2px;
+}

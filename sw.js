@@ -1,4 +1,4 @@
-const CACHE_NAME = "zuskafe-app-shell-v15";
+const CACHE_NAME = "zuskafe-app-shell-v16";
 
 const STATIC_ASSETS = [
   "./",
